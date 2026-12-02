@@ -100,18 +100,44 @@ export function ProjectDialog({ project, onOpenChange }: Props) {
                 </dl>
               </section>
 
-              {project.repo && (
-                <a
-                  href={project.repo}
-                  target="_blank"
-                  rel="noreferrer"
-                  className={cn(buttonVariants({ variant: 'default', size: 'lg' }), 'h-10 w-full')}
-                >
-                  <GitHubIcon data-icon="inline-start" />
-                  {ui.projects.source}
-                  <ArrowUpRightIcon data-icon="inline-end" />
-                  <span className="sr-only">(GitHub)</span>
-                </a>
+              {(project.repo || project.liveUrl || project.figmaUrl) && (
+                <div className="grid gap-2 sm:grid-cols-2">
+                  {project.repo && (
+                    <a
+                      href={project.repo}
+                      target="_blank"
+                      rel="noreferrer"
+                      className={cn(buttonVariants({ variant: 'default', size: 'lg' }), 'h-10 w-full')}
+                    >
+                      <GitHubIcon data-icon="inline-start" />
+                      {ui.projects.source}
+                      <ArrowUpRightIcon data-icon="inline-end" />
+                      <span className="sr-only">(GitHub)</span>
+                    </a>
+                  )}
+                  {project.liveUrl && (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className={cn(buttonVariants({ variant: 'outline', size: 'lg' }), 'h-10 w-full')}
+                    >
+                      {ui.projects.liveSite}
+                      <ArrowUpRightIcon data-icon="inline-end" />
+                    </a>
+                  )}
+                  {project.figmaUrl && (
+                    <a
+                      href={project.figmaUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className={cn(buttonVariants({ variant: 'outline', size: 'lg' }), 'h-10 w-full')}
+                    >
+                      {ui.projects.figma}
+                      <ArrowUpRightIcon data-icon="inline-end" />
+                    </a>
+                  )}
+                </div>
               )}
             </div>
           </div>

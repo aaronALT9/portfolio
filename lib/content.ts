@@ -60,6 +60,8 @@ export type Project = {
   stack: { name: string; detail: Localized }[]
   images: ProjectImage[]
   repo?: string
+  liveUrl?: string
+  figmaUrl?: string
   upcoming?: boolean
 }
 
@@ -73,8 +75,8 @@ export const projects: Project[] = [
       en: 'Interactive storytelling about changing food spending in British households.',
     },
     context: {
-      fr: 'Projet one page réalisé pour la SAÉ 303-2 du BUT MMI. En reprenant les codes éditoriaux du journal The Guardian, il met en lumière la baisse des achats alimentaires au Royaume-Uni et la hausse des dépenses en restauration à partir de données publiques du Defra.',
-      en: 'One-page project built for MMI unit SAÉ 303-2. Inspired by The Guardian’s editorial style, it highlights falling UK grocery purchases and rising spending on eating out using public Defra data.',
+      fr: 'Projet one page réalisé pour la SAÉ 303-2 du BUT MMI. Je me suis inspiré des codes éditoriaux de The Guardian tout en prenant des libertés artistiques pour créer une identité visuelle propre, avec une expérimentation du glassmorphism. Le site met en lumière la baisse des achats alimentaires au Royaume-Uni et la hausse des dépenses en restauration à partir de données publiques du Defra.',
+      en: 'One-page project built for MMI unit SAÉ 303-2. I took creative liberties with The Guardian’s editorial codes to create a distinct visual identity, experimenting with glassmorphism. The site highlights falling UK grocery purchases and rising spending on eating out using public Defra data.',
     },
     categories: ['front'],
     tags: ['HTML', 'CSS', 'JavaScript', 'Chart.js', 'GSAP'],
@@ -93,6 +95,13 @@ export const projects: Project[] = [
     ],
     images: [
       {
+        src: '/projects/shrinking-basket-home.png',
+        alt: {
+          fr: "Capture d'écran de la page d'accueil de The Shrinking Basket",
+          en: 'Screenshot of The Shrinking Basket homepage',
+        },
+      },
+      {
         src: '/projects/shrinking-basket-cover.jpg',
         alt: {
           fr: 'Visuel abstrait vert et bleu de la page The Shrinking Basket',
@@ -101,6 +110,9 @@ export const projects: Project[] = [
       },
     ],
     repo: 'https://github.com/aaronALT9/SAE302-2',
+    liveUrl: 'https://the-shrinking-basket.vercel.app/',
+    figmaUrl:
+      'https://www.figma.com/design/7hT0Swb1BnY7vVCY2BTw1J/The-Shrinking-Basket-%E2%80%93-Maquette--SA%C3%89-?node-id=1-6&t=447jgFqKp7Oqe1eS-1',
   },
   {
     slug: 'plexiglass',
