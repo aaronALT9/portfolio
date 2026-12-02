@@ -102,6 +102,34 @@ export const projects: Project[] = [
         },
       },
       {
+        src: '/projects/basket-screen/Sans titre.png',
+        alt: {
+          fr: "Capture d'écran de la présentation et des chiffres clés",
+          en: 'Screenshot of the project introduction and key figures',
+        },
+      },
+      {
+        src: '/projects/basket-screen/Sans titre1.png',
+        alt: {
+          fr: "Capture d'écran du graphique comparant les dépenses alimentaires",
+          en: 'Screenshot of the chart comparing food spending',
+        },
+      },
+      {
+        src: '/projects/basket-screen/Sans titre2.png',
+        alt: {
+          fr: "Capture d'écran du graphique sur l'évolution des achats alimentaires",
+          en: 'Screenshot of the chart showing changes in food purchases',
+        },
+      },
+      {
+        src: '/projects/basket-screen/Sans titre3.png',
+        alt: {
+          fr: "Capture d'écran du tableau détaillé des achats par groupe alimentaire",
+          en: 'Screenshot of the detailed food purchases table by food group',
+        },
+      },
+      {
         src: '/projects/shrinking-basket-cover.jpg',
         alt: {
           fr: 'Visuel abstrait vert et bleu de la page The Shrinking Basket',
