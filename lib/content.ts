@@ -65,6 +65,44 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: 'shrinking-basket',
+    title: 'The Shrinking Basket',
+    kind: { fr: 'SAÉ MMI · Data storytelling', en: 'MMI project · Data storytelling' },
+    summary: {
+      fr: 'Storytelling interactif sur l’évolution des dépenses alimentaires des ménages britanniques.',
+      en: 'Interactive storytelling about changing food spending in British households.',
+    },
+    context: {
+      fr: 'Projet one page réalisé pour la SAÉ 303-2 du BUT MMI. En reprenant les codes éditoriaux du journal The Guardian, il met en lumière la baisse des achats alimentaires au Royaume-Uni et la hausse des dépenses en restauration à partir de données publiques du Defra.',
+      en: 'One-page project built for MMI unit SAÉ 303-2. Inspired by The Guardian’s editorial style, it highlights falling UK grocery purchases and rising spending on eating out using public Defra data.',
+    },
+    categories: ['front'],
+    tags: ['HTML', 'CSS', 'JavaScript', 'Chart.js', 'GSAP'],
+    features: [
+      { fr: 'Dépenses à domicile et en restauration comparées par année', en: 'At-home and restaurant spending compared by year' },
+      { fr: 'Graphiques interactifs filtrables par groupe alimentaire', en: 'Interactive charts filterable by food group' },
+      { fr: 'Animations déclenchées au scroll et rejouables', en: 'Scroll-triggered, replayable animations' },
+      { fr: 'Tableau de données équivalent et prise en charge des animations réduites', en: 'Equivalent data table and reduced-motion support' },
+    ],
+    stack: [
+      { name: 'HTML5 · CSS3', detail: { fr: 'Page sémantique et mise en page responsive', en: 'Semantic page and responsive layout' } },
+      { name: 'JavaScript', detail: { fr: 'Logique vanilla et gestion centralisée des états', en: 'Vanilla logic and centralised state management' } },
+      { name: 'Chart.js', detail: { fr: 'Visualisations de données interactives', en: 'Interactive data visualisations' } },
+      { name: 'GSAP · ScrollTrigger', detail: { fr: 'Animations de chiffres et déclenchements au scroll', en: 'Number animations and scroll triggers' } },
+      { name: 'Defra', detail: { fr: 'Données publiques nettoyées et synthétisées', en: 'Cleaned and summarised public data' } },
+    ],
+    images: [
+      {
+        src: '/projects/shrinking-basket-cover.jpg',
+        alt: {
+          fr: 'Visuel abstrait vert et bleu de la page The Shrinking Basket',
+          en: 'Green and blue abstract visual for The Shrinking Basket',
+        },
+      },
+    ],
+    repo: 'https://github.com/aaronALT9/SAE302-2',
+  },
+  {
     slug: 'plexiglass',
     title: 'Configurateur Plexiglass',
     kind: { fr: 'Stage · CTRLZ SAS', en: 'Internship · CTRLZ SAS' },
