@@ -323,7 +323,7 @@
   height: 28svh;
   content: '';
   pointer-events: none;
-  background: radial-gradient(ellipse at 50% 50%, rgba(119, 160, 35, 0.16), transparent 70%);
+  background: linear-gradient(180deg, transparent 0%, var(--background) 100%);
 }
 
 @media (min-width: 768px) {
@@ -1305,8 +1305,7 @@ textarea[data-slot='textarea'],
   min-height: 100svh;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 53% 54%, rgba(119, 160, 35, 0.22), transparent 43%),
-    radial-gradient(ellipse at 50% 100%, rgba(213, 255, 63, 0.06), transparent 52%);
+    radial-gradient(ellipse at 53% 54%, rgba(119, 160, 35, 0.22), transparent 43%);
 }
 
 .hero-image {
@@ -1315,41 +1314,19 @@ textarea[data-slot='textarea'],
   inset: 0;
   overflow: hidden;
   pointer-events: none;
-  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 62%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 0%, #000 62%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 88%, transparent 100%);
 }
 
 .hero-portrait {
-  object-fit: contain;
-  object-position: center center;
+  object-fit: cover;
+  object-position: center 30%;
   opacity: 0.78;
-  transform: scale(0.9);
+  transform: scale(1.08);
   transform-origin: center center;
   transition: transform 450ms ease-out;
-  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 11%, #000 70%, transparent 100%),
-    linear-gradient(to right, transparent 0%, #000 11%, #000 89%, transparent 100%);
-  -webkit-mask-composite: source-in;
-  mask-image: linear-gradient(to bottom, transparent 0%, #000 11%, #000 70%, transparent 100%),
-    linear-gradient(to right, transparent 0%, #000 11%, #000 89%, transparent 100%);
-  mask-composite: intersect;
-}
-
-@media (min-width: 768px) and (max-width: 1199px) {
-  .hero-portrait {
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, transparent 25%, #000 33%, #000 62%, transparent 80%),
-      linear-gradient(to right, transparent 0%, #000 11%, #000 89%, transparent 100%);
-    mask-image: linear-gradient(to bottom, transparent 0%, transparent 25%, #000 33%, #000 62%, transparent 80%),
-      linear-gradient(to right, transparent 0%, #000 11%, #000 89%, transparent 100%);
-  }
-}
-
-@media (min-width: 1200px) and (max-width: 1399px) {
-  .hero-portrait {
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, transparent 15%, #000 22%, #000 62%, transparent 88%),
-      linear-gradient(to right, transparent 0%, #000 11%, #000 89%, transparent 100%);
-    mask-image: linear-gradient(to bottom, transparent 0%, transparent 15%, #000 22%, #000 62%, transparent 88%),
-      linear-gradient(to right, transparent 0%, #000 11%, #000 89%, transparent 100%);
-  }
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 11%, #000 89%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 11%, #000 89%, transparent 100%);
 }
 
 .hero-image::after {
@@ -1530,12 +1507,10 @@ textarea[data-slot='textarea'],
 
   .hero-portrait {
     object-fit: cover;
-    object-position: center center;
+    object-position: center 30%;
     opacity: 0.7;
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 7%, #000 57%, transparent 91%),
-      linear-gradient(to right, transparent 0%, #000 6%, #000 94%, transparent 100%);
-    mask-image: linear-gradient(to bottom, transparent 0%, #000 7%, #000 57%, transparent 91%),
-      linear-gradient(to right, transparent 0%, #000 6%, #000 94%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 6%, #000 94%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 6%, #000 94%, transparent 100%);
   }
 
   .hero-image::after {

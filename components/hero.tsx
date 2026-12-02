@@ -26,7 +26,7 @@ export function Hero() {
       const bounds = hero.getBoundingClientRect()
       const x = (event.clientX - bounds.left) / bounds.width - 0.5
       const y = (event.clientY - bounds.top) / bounds.height - 0.5
-      image.style.transform = `translate3d(${x * -8}px, ${y * -6}px, 0) scale(0.78)`
+      image.style.transform = `translate3d(${x * -8}px, ${y * -6}px, 0) scale(1.02)`
     }
     const reset = () => {
       image.style.transform = ''
@@ -48,7 +48,7 @@ export function Hero() {
       <div className="hero-image" aria-hidden="true">
         <Image
           className="hero-portrait"
-          src="/hero-portrait.png"
+          src="/hero-portrait%20(2).png"
           alt=""
           fill
           priority
